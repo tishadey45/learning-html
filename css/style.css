@@ -1,0 +1,20 @@
+.blog{
+    background-color: rgb(225, 255, 0);
+}
+
+h2{
+    text-decoration: underline;
+}
+#second-blog{
+    background-color: aqua;
+}
+#tisha{
+    color: brown;
+    border: 2px solid black;
+    width: 50px;
+    height: 100px;
+    display: block;
+}
+li{
+    display: inline;
+}
